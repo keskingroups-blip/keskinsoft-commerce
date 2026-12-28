@@ -8,7 +8,7 @@
 > **Önemli:** Kurulum paketini Releases bölümünden indirin.
 
 
-# KESKINSOFT Commerce v1.0.3
+# KESKINSOFT Commerce v1.0.7
 
 **Free Self-Hosted E-Commerce Platform**
 
