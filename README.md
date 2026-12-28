@@ -1,3 +1,15 @@
+
+[![Download Commerce](https://img.shields.io/badge/DOWNLOAD-COMMERCE%20v1.0.7-2ea44f?style=for-the-badge&logo=github)](https://github.com/keskingroups-blip/keskinsoft-commerce/releases/download/v1.0.7/KESKINSOFT-COMMERCE-V1.0.7.zip)
+
+[![Live Demo](https://img.shields.io/badge/LIVE-DEMO-blue?style=for-the-badge)](https://commerce.demo.keskinsoft.com/)
+
+[![Official Website](https://img.shields.io/badge/OFFICIAL-WEBSITE-orange?style=for-the-badge)](https://keskinsoft.com/commerce/)
+
+> **Important:** Download the installation package from Releases, not the repository's Source Code ZIP.
+>
+> **Önemli:** Kurulum paketini Releases bölümünden indirin.
+
+
 # KESKINSOFT Commerce v1.0.3
 
 **Free Self-Hosted E-Commerce Platform**
