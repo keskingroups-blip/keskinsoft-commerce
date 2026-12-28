@@ -95,3 +95,14 @@ https://commerce.demo.keskinsoft.com/
 Copyright © 2026 KESKINSOFT.
 
 Software & Digital Technologies
+
+## Screenshots / Ekran Görüntüleri
+
+### Storefront / Mağaza
+<img width="1280" height="870" alt="magaza" src="https://github.com/user-attachments/assets/802bdac3-91da-48e1-a50f-2f36d6c604ca" />
+
+### Admin Dashboard / Yönetim Paneli
+<img width="1200" height="800" alt="panel" src="https://github.com/user-attachments/assets/044463f9-a054-4832-8762-8f241700b2cd" />
+### Installation Wizard / Kurulum Sihirbazı
+<img width="1200" height="800" alt="kurulum" src="https://github.com/user-attachments/assets/597d8ce0-08b3-4f1f-8c73-541f45853a13" />
+
